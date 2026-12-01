@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{> head-meta pageTitle="Cookie Policy & Analytics Preferences | TechieNutpam"
+    pageDescription="Understand which essential and consent-gated analytics cookies TechieNutpam
+    Schools uses, and manage, update, or withdraw your consent preferences anytime."
+    breadcrumbTitle="Cookie Policy" }}
+  </head>
+  <body
+    data-form-endpoint="{{env.formEndpoint}}"
+    data-turnstile-key="{{env.turnstileSiteKey}}"
+    data-gtm-id="{{env.gtmId}}"
+    data-whatsapp-number="{{site.contact.whatsappNumber}}"
+  >
+    {{> header activeNav=""}}
+
+    <main id="main-content" class="bg-canvas py-14 md:py-20">
+      <div class="container-shell max-w-3xl">
+        <div class="card-surface p-7 sm:p-10">
+          <span class="mono-eyebrow text-royal">Privacy Controls</span>
+          <h1 class="text-ink mt-2 text-3xl font-bold sm:text-4xl">Cookie Policy</h1>
+          <p class="text-ink-dim mt-3 text-base">
+            How we use browser storage and cookies on TechieNutpam Schools, and how you control
+            non-essential analytics scripts.
+          </p>
+
+          <div class="text-ink-dim mt-8 space-y-6 text-sm leading-relaxed">
+            <section>
+              <h2 class="text-ink text-lg font-bold">1. Essential Storage</h2>
+              <p class="mt-2">
+                We store your cookie consent preference locally in your browser
+                (`tn_schools_cookie_consent_v1`) so the site remembers your choice without
+                repeatedly prompting you.
+              </p>
+            </section>
+
+            <section>
+              <h2 class="text-ink text-lg font-bold">2. Optional Analytics (Consent-Gated)</h2>
+              <p class="mt-2">
+                When enabled and consented, Google Tag Manager / Google Analytics 4 collects
+                aggregated page performance and conversion events (form enquiries, WhatsApp clicks,
+                and pillar exploration). Analytics scripts do not load if you select
+                <strong>Reject Non-Essential</strong>.
+              </p>
+            </section>
+
+            <section class="border-line bg-canvas rounded-2xl border p-5">
+              <h2 class="text-ink text-base font-bold">Update Your Consent Preference</h2>
+              <p class="text-ink-dim mt-1 text-sm">
+                You can review, change, or withdraw analytics consent at any time below:
+              </p>
+              <button type="button" data-open-cookie-settings class="btn-primary mt-4">
+                Open Cookie Settings
+              </button>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    {{> footer}} {{> cookie-banner}}
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

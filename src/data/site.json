@@ -1,0 +1,92 @@
+{
+  "brandName": "TechieNutpam Schools",
+  "parentBrandName": "TechieNutpam",
+  "legalName": "TechieNutpam (OPC) Private Limited",
+  "tagline": "Design · Develop · Deliver",
+  "parentUrl": "https://techienutpam.com",
+  "brochureWebUrl": "https://www.techienutpam.in",
+  "address": {
+    "line1": "207, IIC, 2nd Floor, Velachery Rd, Dhadeswaram Nagar",
+    "city": "Velachery, Chennai",
+    "state": "Tamil Nadu",
+    "postalCode": "600042",
+    "country": "India",
+    "mapsQueryUrl": "https://maps.google.com/?q=207,+IIC,+2nd+Floor,+Velachery+Rd,+Dhadeswaram+Nagar,+Velachery,+Chennai,+Tamil+Nadu+600042"
+  },
+  "contact": {
+    "primaryPhoneDisplay": "+91\u00a088389\u00a026094",
+    "primaryPhoneHref": "tel:+918838926094",
+    "secondaryPhoneDisplay": "+91\u00a097153\u00a034421",
+    "secondaryPhoneHref": "tel:+919715334421",
+    "agencyPhoneDisplay": "+91\u00a096290\u00a092984",
+    "agencyPhoneHref": "tel:+919629092984",
+    "schoolsEmail": "prasannakanthan@techienutpam.in",
+    "generalEmail": "contact@techienutpam.in",
+    "supportEmail": "support@techienutpam.in",
+    "whatsappNumber": "918838926094",
+    "whatsappHref": "https://wa.me/918838926094?text=Hi%20TechieNutpam%20team%2C%20we%20would%20like%20to%20book%20a%20free%20digital%20audit%20for%20our%20school.",
+    "hours": "Mon – Sat, 9:00 AM – 7:00 PM IST"
+  },
+  "social": [
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/techienutpam/"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/company/techienutpam/"
+    },
+    {
+      "name": "Facebook",
+      "href": "https://www.facebook.com/techienutpam"
+    },
+    {
+      "name": "Twitter",
+      "href": "https://twitter.com/techienutpam"
+    }
+  ],
+  "onboardingSteps": [
+    {
+      "title": "Complete setup",
+      "description": "Website, CRM, ERP, domain, and brand channels configured end to end."
+    },
+    {
+      "title": "Data migration",
+      "description": "Existing student, staff, fee, and enquiry spreadsheets imported cleanly."
+    },
+    {
+      "title": "Staff training",
+      "description": "Hands-on walkthroughs tailored to admissions, front office, and teachers."
+    },
+    {
+      "title": "Ongoing support",
+      "description": "Dedicated local team in Chennai for updates, campaigns, and seasonal peaks."
+    }
+  ],
+  "outcomes": [
+    {
+      "index": "01",
+      "title": "More admission enquiries, every season",
+      "description": "Search, social campaigns, landing pages, and instant WhatsApp follow-ups working together.",
+      "tint": "indigo"
+    },
+    {
+      "index": "02",
+      "title": "A stronger, more trusted brand in your city",
+      "description": "Consistent visual identity across website, prospectus, reels, and Google Business Profile.",
+      "tint": "gold"
+    },
+    {
+      "index": "03",
+      "title": "Smoother operations with less paperwork",
+      "description": "Attendance, fees, circulars, transport, and visitor logs shaped around your staff workflow.",
+      "tint": "mint"
+    },
+    {
+      "index": "04",
+      "title": "Happier, better-informed parents",
+      "description": "Clear communication, digital fee receipts, timely alerts, and responsive online touchpoints.",
+      "tint": "sky"
+    }
+  ]
+}

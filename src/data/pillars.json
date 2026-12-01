@@ -1,0 +1,341 @@
+[
+  {
+    "id": "website-digital-presence",
+    "number": "01",
+    "shortLabel": "Websites",
+    "title": "Website and Digital Presence",
+    "tag": "Website and Digital Presence",
+    "headlinePrefix": "Your school's front gate,",
+    "headlineAccent": "online.",
+    "summary": "Fast, mobile-friendly digital properties that make parents trust your campus before they ever walk through the gate.",
+    "mockupType": "website",
+    "services": [
+      {
+        "title": "School Website Design & Development",
+        "description": "Custom, mobile-friendly school websites with secure pages, easy navigation and simple content management.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Admission Landing Pages",
+        "description": "High-converting admission pages with enquiry forms, Google & Meta integration, and campaign tracking.",
+        "tint": "gold"
+      },
+      {
+        "title": "Event & Annual Day Microsites",
+        "description": "Dedicated event pages with schedules, live updates, photo galleries and shareable links.",
+        "tint": "mint"
+      },
+      {
+        "title": "Website Maintenance & Hosting",
+        "description": "Secure SSL hosting, regular updates, backups and reliable technical support.",
+        "tint": "purple"
+      },
+      {
+        "title": "Official Domain & Email",
+        "description": "Custom school email addresses, domain management and ongoing account support.",
+        "tint": "rose"
+      },
+      {
+        "title": "Alumni Portal",
+        "description": "Alumni directory, success stories, event updates and community engagement.",
+        "tint": "sky"
+      },
+      {
+        "title": "Photo & Video Gallery",
+        "description": "Organised event galleries with photo albums, video uploads and shareable links.",
+        "tint": "amber"
+      }
+    ]
+  },
+  {
+    "id": "admissions-lead-generation",
+    "number": "02",
+    "shortLabel": "Admissions",
+    "title": "Admissions and Lead Generation",
+    "tag": "Admissions and Lead Generation",
+    "headlinePrefix": "We bring the right parents to",
+    "headlineAccent": "your door.",
+    "summary": "From hyperlocal Google & Meta campaigns to an admission CRM built around your counsellors' follow-up rhythm.",
+    "mockupType": "admissions",
+    "services": [
+      {
+        "title": "Admission Campaign Planning",
+        "description": "Strategic admission timelines, budget planning, targeted messaging and weekly performance reports.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Google Ads Campaigns",
+        "description": "Location-based search ads, targeted keywords, enquiry generation and continuous optimisation.",
+        "tint": "gold"
+      },
+      {
+        "title": "Facebook & Instagram Ads",
+        "description": "Targeted social media campaigns with engaging creatives, lead generation and A/B testing.",
+        "tint": "mint"
+      },
+      {
+        "title": "Lead Capture Forms",
+        "description": "Simple enquiry forms across websites and social media with instant alerts and centralised lead tracking.",
+        "tint": "purple"
+      },
+      {
+        "title": "Admission Enquiry CRM",
+        "description": "Custom lead management, automated follow-ups, counsellor tracking and performance reports.",
+        "tint": "rose"
+      },
+      {
+        "title": "WhatsApp Marketing & Automation",
+        "description": "Automated replies, scheduled follow-ups, admission reminders and WhatsApp Business integration.",
+        "tint": "sky"
+      },
+      {
+        "title": "SMS & Email Campaigns",
+        "description": "Targeted admission updates, deadline reminders, enquiry emails and campaign performance reports.",
+        "tint": "amber"
+      },
+      {
+        "title": "Virtual Campus Tour",
+        "description": "360° campus walkthroughs showcasing classrooms, labs, libraries and facilities.",
+        "tint": "sky"
+      }
+    ]
+  },
+  {
+    "id": "marketing-and-branding",
+    "number": "03",
+    "shortLabel": "Branding",
+    "title": "Marketing and Branding",
+    "tag": "Marketing and Branding",
+    "headlinePrefix": "Your story, told with creativity and",
+    "headlineAccent": "consistency.",
+    "summary": "A cohesive identity across prospectuses, campus stationery, Instagram reels, newsletters, and parent stories.",
+    "mockupType": "branding",
+    "services": [
+      {
+        "title": "Social Media Management",
+        "description": "Content calendars, regular posting, audience engagement and monthly performance reports.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Instagram Creatives & Reels",
+        "description": "Branded posts, event reels, achievement highlights and engaging social media content.",
+        "tint": "gold"
+      },
+      {
+        "title": "Graphic Design",
+        "description": "Posters, flyers, banners, invitations, certificates and print-ready designs.",
+        "tint": "mint"
+      },
+      {
+        "title": "Brochure & Prospectus Design",
+        "description": "Professional layouts, engaging photography and print-ready or digital brochures.",
+        "tint": "purple"
+      },
+      {
+        "title": "Logo & Brand Identity",
+        "description": "Logo design, colour palettes, typography guidelines and consistent brand templates.",
+        "tint": "rose"
+      },
+      {
+        "title": "Newsletters & School Magazine",
+        "description": "Monthly newsletters, annual magazines, content editing and print-ready layouts.",
+        "tint": "sky"
+      },
+      {
+        "title": "Video Production & Editing",
+        "description": "School promotional videos, event highlights, testimonials and social media edits.",
+        "tint": "amber"
+      },
+      {
+        "title": "Content Writing",
+        "description": "Website content, admission copy, blogs, announcements and SEO-friendly articles.",
+        "tint": "sky"
+      }
+    ]
+  },
+  {
+    "id": "seo-online-reputation",
+    "number": "04",
+    "shortLabel": "SEO & Reviews",
+    "title": "SEO and Online Reputation",
+    "tag": "SEO and Online Reputation",
+    "headlinePrefix": "When parents search, your school",
+    "headlineAccent": "comes first.",
+    "summary": "Show up at the top of Google Search and Google Maps across every neighbourhood and school branch.",
+    "mockupType": "seo",
+    "services": [
+      {
+        "title": "Search Engine Optimisation (SEO)",
+        "description": "Keyword research, technical SEO, website optimisation and monthly performance reports.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Google Business Profile",
+        "description": "Profile optimisation, regular updates, customer reviews and improved Google Maps visibility.",
+        "tint": "gold"
+      },
+      {
+        "title": "Review & Reputation Management",
+        "description": "Review collection, customer feedback monitoring, instant alerts and reputation growth.",
+        "tint": "mint"
+      },
+      {
+        "title": "Local SEO for Every Branch",
+        "description": "Branch-specific Google profiles, local keywords and consistent business information.",
+        "tint": "purple"
+      }
+    ]
+  },
+  {
+    "id": "school-management-tools",
+    "number": "05",
+    "shortLabel": "School ERP",
+    "title": "School Management Tools",
+    "tag": "School Management Tools",
+    "headlinePrefix": "Less paperwork, more teaching. Tools tailored to",
+    "headlineAccent": "your school.",
+    "summary": "Custom-fitted attendance, fees, parent communication, bus tracking, and visitor workflows built around your staff.",
+    "mockupType": "erp",
+    "services": [
+      {
+        "title": "Student Attendance Tracking",
+        "description": "QR and biometric attendance, instant parent alerts and daily attendance reports.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Staff Attendance Tracking",
+        "description": "Biometric and QR check-ins, leave management, overtime reports and payroll exports.",
+        "tint": "gold"
+      },
+      {
+        "title": "School ERP System",
+        "description": "Student records, timetables, fee management and role-based access for staff.",
+        "tint": "mint"
+      },
+      {
+        "title": "Online Fee Payment",
+        "description": "UPI, cards and net banking with automatic receipts and payment reminders.",
+        "tint": "purple"
+      },
+      {
+        "title": "Parent Communication App",
+        "description": "School notices, progress reports, attendance updates and teacher messaging.",
+        "tint": "rose"
+      },
+      {
+        "title": "Homework & Circulars",
+        "description": "Online homework, attachments, read status and digital circular archives.",
+        "tint": "sky"
+      },
+      {
+        "title": "Bus Tracking",
+        "description": "Live bus location, arrival alerts, route history and transport monitoring.",
+        "tint": "amber"
+      },
+      {
+        "title": "Visitor Management",
+        "description": "Digital visitor entry, staff alerts, pre-approved passes and visitor records.",
+        "tint": "sky"
+      }
+    ]
+  },
+  {
+    "id": "learning-and-academics",
+    "number": "06",
+    "shortLabel": "Learning & LMS",
+    "title": "Learning and Academics",
+    "tag": "Learning and Academics",
+    "headlinePrefix": "Learning that continues beyond",
+    "headlineAccent": "the classroom.",
+    "summary": "Unified digital learning spaces for live classes, assignments, online assessments, and verifiable student certificates.",
+    "mockupType": "lms",
+    "services": [
+      {
+        "title": "Learning Management System (LMS)",
+        "description": "Live classes, organised study materials, assignments, grading and progress tracking.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Online Exams & Assessments",
+        "description": "Online tests, automated evaluation, instant scores and performance reports.",
+        "tint": "gold"
+      },
+      {
+        "title": "Digital Certificates",
+        "description": "Custom event and course certificates with QR verification and digital delivery.",
+        "tint": "mint"
+      },
+      {
+        "title": "School Mobile App",
+        "description": "Attendance, homework, fees, circulars and instant notifications in one app.",
+        "tint": "purple"
+      }
+    ]
+  },
+  {
+    "id": "events-made-effortless",
+    "number": "07",
+    "shortLabel": "Events",
+    "title": "Events Made Effortless",
+    "tag": "Events Made Effortless",
+    "headlinePrefix": "We run the digital side, so your team can focus on",
+    "headlineAccent": "the stage.",
+    "summary": "From Annual Days and inter-school competitions to parent orientations — registrations, QR check-ins, and e-certificates handled end to end.",
+    "mockupType": "events",
+    "services": [
+      {
+        "title": "Event Registration Websites",
+        "description": "Online registration, secure payments, participant details and live updates.",
+        "tint": "indigo"
+      },
+      {
+        "title": "QR-Based Event Attendance",
+        "description": "QR check-ins, live attendee counts and session-wise attendance records.",
+        "tint": "gold"
+      },
+      {
+        "title": "On-Spot Registration",
+        "description": "Walk-in registration, instant QR passes and real-time payment collection.",
+        "tint": "mint"
+      },
+      {
+        "title": "E-Certificates",
+        "description": "Custom digital certificates with automated details and QR verification.",
+        "tint": "purple"
+      },
+      {
+        "title": "WhatsApp Event Reminders",
+        "description": "Event reminders, schedule updates, instructions and thank-you messages.",
+        "tint": "sky"
+      }
+    ]
+  },
+  {
+    "id": "ai-advanced-solutions",
+    "number": "08",
+    "shortLabel": "AI & Custom",
+    "title": "AI and Advanced Solutions",
+    "tag": "AI and Advanced Solutions",
+    "headlinePrefix": "Intelligent solutions.",
+    "headlineAccent": "Smarter possibilities.",
+    "summary": "Practical AI admission assistants, real-time leadership dashboards, and custom software built around your institution.",
+    "mockupType": "ai",
+    "services": [
+      {
+        "title": "AI Admission Chatbot",
+        "description": "24/7 automated admission support, instant answers and lead follow-ups.",
+        "tint": "indigo"
+      },
+      {
+        "title": "Management Dashboards",
+        "description": "Real-time analytics and reporting for admissions, fees, attendance and data-driven management insights.",
+        "tint": "gold"
+      },
+      {
+        "title": "Custom Software Development",
+        "description": "Tailored software solutions, expert development, complete setup and ongoing support.",
+        "tint": "mint"
+      }
+    ]
+  }
+]

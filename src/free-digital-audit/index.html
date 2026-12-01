@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{> head-meta pageTitle="Book a Free School Digital Audit | TechieNutpam Schools"
+    pageDescription="Request a free digital audit of your school website, Google Business Profile,
+    Instagram reels and admission enquiry funnel from our Chennai team." breadcrumbTitle="Free
+    Digital Audit" }}
+  </head>
+  <body
+    data-form-endpoint="{{env.formEndpoint}}"
+    data-turnstile-key="{{env.turnstileSiteKey}}"
+    data-gtm-id="{{env.gtmId}}"
+    data-whatsapp-number="{{site.contact.whatsappNumber}}"
+  >
+    {{> header activeNav="audit"}}
+
+    <main id="main-content">
+      <section class="royal-panel py-14 md:py-20">
+        <div class="container-shell max-w-4xl">
+          <span
+            class="bg-gold text-ink inline-block rounded-full px-3 py-1 font-mono text-xs font-bold tracking-wider"
+          >
+            FREE SCHOOL DIGITAL AUDIT
+          </span>
+          <h1 class="mt-4 font-serif text-4xl leading-tight text-white sm:text-5xl">
+            See exactly where your school can
+            <em class="text-gold">win more admissions.</em>
+          </h1>
+          <p class="mt-4 max-w-2xl text-lg leading-relaxed text-indigo-100">
+            Book a free digital audit of your school’s website, social media and Google presence.
+            We’ll review how parents experience your brand online and share clear, practical steps.
+          </p>
+        </div>
+      </section>
+
+      <section class="bg-canvas py-14 md:py-20">
+        <div class="container-shell grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div class="space-y-5 lg:col-span-5">
+            <h2 class="text-ink text-2xl font-bold">What we review during your audit</h2>
+
+            <article class="card-surface p-5">
+              <span class="mono-eyebrow text-royal">01 · Website &amp; Front Gate</span>
+              <h3 class="text-ink mt-1 text-base font-bold">Mobile speed &amp; enquiry flow</h3>
+              <p class="text-ink-dim mt-1 text-sm">
+                Whether parents on phones can find classes, campus facilities, and admission enquiry
+                buttons within seconds.
+              </p>
+            </article>
+
+            <article class="card-surface p-5">
+              <span class="mono-eyebrow text-royal">02 · Google &amp; Local Maps</span>
+              <h3 class="text-ink mt-1 text-base font-bold">
+                Search visibility &amp; parent reviews
+              </h3>
+              <p class="text-ink-dim mt-1 text-sm">
+                How your school ranks for local parent searches, Google Business Profile freshness,
+                and branch-level review health.
+              </p>
+            </article>
+
+            <article class="card-surface p-5">
+              <span class="mono-eyebrow text-royal">03 · Instagram &amp; Brand Story</span>
+              <h3 class="text-ink mt-1 text-base font-bold">Consistency across touchpoints</h3>
+              <p class="text-ink-dim mt-1 text-sm">
+                Visual quality across reels, event highlights, prospectuses, and admission ad
+                creatives.
+              </p>
+            </article>
+
+            <article class="card-surface p-5">
+              <span class="mono-eyebrow text-royal">04 · Admissions &amp; Admin Stack</span>
+              <h3 class="text-ink mt-1 text-base font-bold">CRM, WhatsApp &amp; ERP fit</h3>
+              <p class="text-ink-dim mt-1 text-sm">
+                Opportunities to reduce manual register paperwork, automate enquiry follow-ups, and
+                connect parent communication.
+              </p>
+            </article>
+          </div>
+
+          <div class="card-surface p-6 sm:p-8 lg:col-span-7">
+            <h2 class="text-ink text-xl font-bold">Request Your Free Digital Audit</h2>
+            <p class="text-ink-dim mt-1 mb-6 text-sm">
+              For principals, trustees, correspondents, and school leadership teams.
+            </p>
+            {{> audit-form formId="dedicated-audit"}}
+          </div>
+        </div>
+      </section>
+    </main>
+
+    {{> footer}} {{> cookie-banner}}
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

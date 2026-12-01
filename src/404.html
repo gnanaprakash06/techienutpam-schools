@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{> head-meta pageTitle="Page Not Found (404) — Schools | TechieNutpam Chennai"
+    pageDescription="The requested page on TechieNutpam Schools could not be found. Return home,
+    explore our 8 school solution pillars, or book a free digital audit." breadcrumbTitle="Page Not
+    Found" forceNoindex=true }}
+  </head>
+  <body
+    data-form-endpoint="{{env.formEndpoint}}"
+    data-turnstile-key="{{env.turnstileSiteKey}}"
+    data-gtm-id="{{env.gtmId}}"
+    data-whatsapp-number="{{site.contact.whatsappNumber}}"
+  >
+    {{> header activeNav=""}}
+
+    <main id="main-content" class="bg-canvas py-20 md:py-28">
+      <div class="container-shell max-w-2xl text-center">
+        <span
+          class="bg-gold text-ink inline-block rounded-full px-3.5 py-1 font-mono text-xs font-bold tracking-wider"
+        >
+          ERROR 404
+        </span>
+        <h1 class="text-ink mt-4 font-serif text-5xl sm:text-6xl">This page could not be found.</h1>
+        <p class="text-ink-dim mt-4 text-base leading-relaxed">
+          The link may have moved or been mistyped. Explore our school solutions or book a free
+          digital audit below.
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="{{url '/'}}" class="btn-primary">Back to Home</a>
+          <a href="{{url '/solutions/'}}" class="btn-outline">Explore 8 Pillars</a>
+          <a href="{{url '/free-digital-audit/'}}" class="btn-outline">Book Free Audit</a>
+          <a href="{{url '/contact/'}}" class="btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </main>
+
+    {{> footer}} {{> cookie-banner}}
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

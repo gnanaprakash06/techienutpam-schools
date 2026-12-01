@@ -1,0 +1,237 @@
+<form class="audit-form space-y-5" data-audit-form novalidate>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div>
+      <label for="{{formId}}-school" class="text-ink mb-1.5 block text-sm font-semibold">
+        School Name
+        <span class="text-red-700" aria-hidden="true">*</span>
+      </label>
+      <input
+        id="{{formId}}-school"
+        name="schoolName"
+        type="text"
+        required
+        autocomplete="organization"
+        maxlength="140"
+        placeholder="e.g. Vidhya Vikas Matriculation School…"
+        class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface min-h-11 w-full rounded-xl border px-3.5 py-2.5 text-base"
+      />
+      <p id="{{formId}}-school-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+    </div>
+
+    <div>
+      <label for="{{formId}}-name" class="text-ink mb-1.5 block text-sm font-semibold">
+        Your Name &amp; Role
+        <span class="text-red-700" aria-hidden="true">*</span>
+      </label>
+      <input
+        id="{{formId}}-name"
+        name="contactName"
+        type="text"
+        required
+        autocomplete="name"
+        maxlength="120"
+        placeholder="e.g. Dr. Kavitha S (Principal)…"
+        class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface min-h-11 w-full rounded-xl border px-3.5 py-2.5 text-base"
+      />
+      <p id="{{formId}}-name-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+    </div>
+  </div>
+
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div>
+      <label for="{{formId}}-phone" class="text-ink mb-1.5 block text-sm font-semibold">
+        Phone / WhatsApp Number
+        <span class="text-red-700" aria-hidden="true">*</span>
+      </label>
+      <input
+        id="{{formId}}-phone"
+        name="phone"
+        type="tel"
+        required
+        inputmode="tel"
+        autocomplete="tel"
+        maxlength="18"
+        placeholder="+91 98765 43210…"
+        class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface min-h-11 w-full rounded-xl border px-3.5 py-2.5 text-base"
+      />
+      <p class="text-ink-faint mt-1 text-xs">10-digit Indian mobile (with or without +91).</p>
+      <p id="{{formId}}-phone-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+    </div>
+
+    <div>
+      <label for="{{formId}}-email" class="text-ink mb-1.5 block text-sm font-semibold">
+        Official Email Address
+        <span class="text-red-700" aria-hidden="true">*</span>
+      </label>
+      <input
+        id="{{formId}}-email"
+        name="email"
+        type="email"
+        required
+        spellcheck="false"
+        autocomplete="email"
+        maxlength="140"
+        placeholder="principal@yourschool.edu.in…"
+        class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface min-h-11 w-full rounded-xl border px-3.5 py-2.5 text-base"
+      />
+      <p id="{{formId}}-email-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+    </div>
+  </div>
+
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div>
+      <label for="{{formId}}-city" class="text-ink mb-1.5 block text-sm font-semibold">
+        City / District
+        <span class="text-red-700" aria-hidden="true">*</span>
+      </label>
+      <input
+        id="{{formId}}-city"
+        name="city"
+        type="text"
+        required
+        autocomplete="address-level2"
+        maxlength="80"
+        placeholder="e.g. Chennai, Coimbatore, Madurai…"
+        class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface min-h-11 w-full rounded-xl border px-3.5 py-2.5 text-base"
+      />
+      <p id="{{formId}}-city-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+    </div>
+
+    <div>
+      <label for="{{formId}}-website" class="text-ink mb-1.5 block text-sm font-semibold">
+        Current School Website
+        <span class="text-ink-faint font-normal">(optional)</span>
+      </label>
+      <input
+        id="{{formId}}-website"
+        name="websiteUrl"
+        type="url"
+        spellcheck="false"
+        autocomplete="url"
+        maxlength="200"
+        placeholder="https://yourschool.edu.in…"
+        class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface min-h-11 w-full rounded-xl border px-3.5 py-2.5 text-base"
+      />
+      <p id="{{formId}}-website-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+    </div>
+  </div>
+
+  <fieldset class="space-y-2.5">
+    <legend class="text-ink text-sm font-semibold">
+      What would you like us to audit or build?
+    </legend>
+    <div class="grid gap-2 sm:grid-cols-2">
+      <label
+        class="border-line bg-canvas text-ink hover:border-royal flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border px-3 py-2 text-sm"
+      >
+        <input
+          type="checkbox"
+          name="interests[]"
+          value="Website & Digital Presence"
+          class="accent-royal h-4 w-4"
+        />
+        <span>Website &amp; Digital Presence</span>
+      </label>
+      <label
+        class="border-line bg-canvas text-ink hover:border-royal flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border px-3 py-2 text-sm"
+      >
+        <input
+          type="checkbox"
+          name="interests[]"
+          value="Admissions & Lead Generation"
+          class="accent-royal h-4 w-4"
+        />
+        <span>Admissions &amp; Lead Generation</span>
+      </label>
+      <label
+        class="border-line bg-canvas text-ink hover:border-royal flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border px-3 py-2 text-sm"
+      >
+        <input
+          type="checkbox"
+          name="interests[]"
+          value="Branding, Social & SEO"
+          class="accent-royal h-4 w-4"
+        />
+        <span>Branding, Social Media &amp; SEO</span>
+      </label>
+      <label
+        class="border-line bg-canvas text-ink hover:border-royal flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border px-3 py-2 text-sm"
+      >
+        <input
+          type="checkbox"
+          name="interests[]"
+          value="School ERP, LMS, Events or AI"
+          class="accent-royal h-4 w-4"
+        />
+        <span>School ERP, LMS, Events or AI</span>
+      </label>
+    </div>
+  </fieldset>
+
+  <div>
+    <label for="{{formId}}-notes" class="text-ink mb-1.5 block text-sm font-semibold">
+      Anything specific you want to improve?
+      <span class="text-ink-faint font-normal">(optional)</span>
+    </label>
+    <textarea
+      id="{{formId}}-notes"
+      name="notes"
+      rows="3"
+      maxlength="800"
+      placeholder="Share student strength, branches, or upcoming admission goals…"
+      class="border-line bg-canvas text-ink placeholder:text-ink-faint focus:border-royal focus:bg-surface w-full rounded-xl border px-3.5 py-2.5 text-base"
+    ></textarea>
+  </div>
+
+  <!-- Honeypot anti-spam field (Checklist §9) -->
+  <div class="sr-only" aria-hidden="true">
+    <label for="{{formId}}-trap">Leave this field empty</label>
+    <input id="{{formId}}-trap" name="companyFax" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <!-- Optional Cloudflare Turnstile container (Checklist §9) -->
+  <div class="turnstile-slot" data-turnstile-container></div>
+
+  <!-- Mandatory DPDP Act 2023 Consent Checkbox (Checklist §5: never pre-ticked) -->
+  <div>
+    <label class="text-ink-dim flex min-h-11 cursor-pointer items-start gap-3 text-sm">
+      <input
+        id="{{formId}}-consent"
+        name="privacyConsent"
+        type="checkbox"
+        required
+        class="accent-royal mt-1 h-4.5 w-4.5 shrink-0"
+      />
+      <span>
+        I confirm I am an authorised school representative and agree to the
+        <a href="{{url '/privacy-policy/'}}" class="text-royal font-semibold underline">Privacy
+          Policy</a>
+        under the DPDP Act so TechieNutpam can contact me regarding this audit.
+        <span class="text-red-700" aria-hidden="true">*</span>
+      </span>
+    </label>
+    <p id="{{formId}}-consent-error" class="mt-1 hidden text-xs font-medium text-red-700"></p>
+  </div>
+
+  <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+    <button type="submit" data-submit-btn class="btn-primary w-full cursor-pointer sm:w-auto">
+      Book Free Digital Audit
+    </button>
+    <a
+      href="{{site.contact.whatsappHref}}"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-track="whatsapp_click"
+      class="btn-outline w-full sm:w-auto"
+    >
+      Or Book via WhatsApp ↗
+    </a>
+  </div>
+
+  <div
+    data-form-status
+    role="status"
+    aria-live="polite"
+    class="hidden rounded-xl border p-4 text-sm"
+  ></div>
+</form>

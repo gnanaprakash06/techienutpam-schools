@@ -1,0 +1,63 @@
+<section
+  id="cookie-consent-banner"
+  class="no-print border-line bg-surface fixed right-3 bottom-3 left-3 z-50 hidden max-w-md rounded-2xl border p-4 shadow-2xl sm:right-auto sm:bottom-5 sm:left-5"
+  aria-label="Cookie consent"
+>
+  <div class="flex flex-col gap-3">
+    <div>
+      <h2 class="text-ink text-sm font-bold">Cookie &amp; Analytics Preferences</h2>
+      <p class="text-ink-dim mt-1 text-xs leading-relaxed">
+        We use essential cookies to keep this site reliable and optional analytics cookies only with
+        your consent. Read our
+        <a href="{{url '/cookie-policy/'}}" class="text-royal font-semibold underline">Cookie Policy</a>
+        and
+        <a href="{{url '/privacy-policy/'}}" class="text-royal font-semibold underline">Privacy
+          Policy</a>.
+      </p>
+    </div>
+
+    <div
+      id="cookie-settings-panel"
+      class="border-line bg-canvas hidden rounded-xl border p-3 text-xs"
+    >
+      <div class="flex items-center justify-between py-1">
+        <span class="text-ink font-semibold">Essential Functionality</span>
+        <span class="font-mono text-[11px] font-semibold text-emerald-700">Always Active</span>
+      </div>
+      <label
+        class="border-line mt-2 flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t pt-2"
+      >
+        <span>
+          <span class="text-ink block font-semibold">Analytics Cookies (GA4 / GTM)</span>
+          <span class="text-ink-faint block">Helps us measure page speed and enquiry journeys.</span>
+        </span>
+        <input
+          type="checkbox"
+          id="cookie-analytics-toggle"
+          class="border-line accent-royal h-5 w-5 rounded"
+        />
+      </label>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <button type="button" id="cookie-accept-all" class="btn-primary px-4 py-2 text-xs">
+        Accept All
+      </button>
+      <button type="button" id="cookie-reject-nonessential" class="btn-outline px-4 py-2 text-xs">
+        Reject Non-Essential
+      </button>
+      <button
+        type="button"
+        id="cookie-toggle-settings"
+        class="text-ink-dim hover:text-royal min-h-11 cursor-pointer px-3 text-xs font-semibold underline"
+        aria-expanded="false"
+        aria-controls="cookie-settings-panel"
+      >
+        Settings
+      </button>
+      <button type="button" id="cookie-save-settings" class="btn-gold hidden px-4 py-2 text-xs">
+        Save Preferences
+      </button>
+    </div>
+  </div>
+</section>

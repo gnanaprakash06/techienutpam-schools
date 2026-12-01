@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{> head-meta pageTitle="Terms & Conditions for School Projects | TechieNutpam"
+    pageDescription="Terms governing TechieNutpam Schools website use and digital, software, ERP,
+    and marketing engagements with TechieNutpam (OPC) Private Limited." breadcrumbTitle="Terms &
+    Conditions" }}
+  </head>
+  <body
+    data-form-endpoint="{{env.formEndpoint}}"
+    data-turnstile-key="{{env.turnstileSiteKey}}"
+    data-gtm-id="{{env.gtmId}}"
+    data-whatsapp-number="{{site.contact.whatsappNumber}}"
+  >
+    {{> header activeNav=""}}
+
+    <main id="main-content" class="bg-canvas py-14 md:py-20">
+      <div class="container-shell max-w-3xl">
+        <div class="card-surface p-7 sm:p-10">
+          <span class="mono-eyebrow text-royal">Legal · Effective 10 August 2026</span>
+          <h1 class="text-ink mt-2 text-3xl font-bold sm:text-4xl">Terms &amp; Conditions</h1>
+          <p class="text-ink-dim mt-3 text-base">
+            Terms governing access to this website and the digital, software, and marketing services
+            offered by {{site.legalName}}.
+          </p>
+
+          <div class="text-ink-dim mt-8 space-y-6 text-sm leading-relaxed">
+            <section>
+              <h2 class="text-ink text-lg font-bold">1. Acceptance &amp; Scope of Services</h2>
+              <p class="mt-2">
+                By browsing this website or submitting an enquiry, you accept these Terms &amp;
+                Conditions. Precise project scope, deliverables, timelines, and fees are governed by
+                the separate written proposal or statement of work agreed between your school and
+                {{site.legalName}}.
+              </p>
+            </section>
+
+            <section>
+              <h2 class="text-ink text-lg font-bold">
+                2. Quotations, Revisions &amp; Client Inputs
+              </h2>
+              <p class="mt-2">
+                Quotations remain valid for thirty (30) days unless stated otherwise. Timelines rely
+                on timely content, brand assets, approvals, and account access from your
+                institution. Revisions within agreed scope are included as specified in the
+                proposal; new features or scope expansions are quoted separately as written change
+                requests.
+              </p>
+            </section>
+
+            <section>
+              <h2 class="text-ink text-lg font-bold">3. Fees, Taxes &amp; Third-Party Costs</h2>
+              <p class="mt-2">
+                All fees are exclusive of GST and applicable taxes. Third-party costs (domains,
+                hosting, software licences, stock media, WhatsApp/SMS credits, and ad spend) are
+                billed transparently at cost unless explicitly included in the proposal.
+              </p>
+            </section>
+
+            <section>
+              <h2 class="text-ink text-lg font-bold">
+                4. Intellectual Property &amp; Confidentiality
+              </h2>
+              <p class="mt-2">
+                Ownership of approved custom deliverables transfers upon receipt of full payment.
+                Both parties keep non-public school and business information strictly confidential.
+              </p>
+            </section>
+
+            <section>
+              <h2 class="text-ink text-lg font-bold">
+                5. Warranty, Third-Party Services &amp; Governing Law
+              </h2>
+              <p class="mt-2">
+                We provide a thirty (30) day defect warranty on our deliverables conforming to the
+                agreed specification. Search rankings, ad reach, and third-party platform uptime
+                depend on external networks and algorithms and are not guaranteed. These terms are
+                governed by the laws of India, with exclusive jurisdiction of courts at Chennai,
+                Tamil Nadu.
+              </p>
+            </section>
+
+            <section>
+              <h2 class="text-ink text-lg font-bold">6. Contact</h2>
+              <p class="mt-2">
+                Questions regarding these terms may be sent to
+                <a
+                  href="mailto:{{site.contact.generalEmail}}"
+                  class="text-royal font-semibold underline"
+                >
+                  {{site.contact.generalEmail}}
+                </a>
+                or
+                <a
+                  href="{{site.parentUrl}}/terms-and-conditions"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-royal font-semibold underline"
+                >
+                  viewed on techienutpam.com ↗ </a
+                >.
+              </p>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    {{> footer}} {{> cookie-banner}}
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

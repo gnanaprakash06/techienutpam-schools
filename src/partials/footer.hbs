@@ -1,0 +1,210 @@
+<footer class="border-line bg-surface border-t">
+  <div class="container-shell py-14 md:py-16">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <a href="{{url '/'}}" class="text-ink inline-flex items-center gap-3 no-underline">
+          <img src="{{url '/favicon.svg'}}" alt="" width="36" height="36" class="h-9 w-9" />
+          <span class="text-base font-bold tracking-tight" translate="no">
+            TechieNutpam
+            <span class="text-royal">· Schools</span>
+          </span>
+        </a>
+        <p class="text-ink-dim mt-4 max-w-sm text-sm leading-relaxed">
+          Dedicated K-12 school division of
+          <a
+            href="{{site.parentUrl}}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-royal decoration-line hover:decoration-royal font-semibold underline underline-offset-4"
+          >
+            TechieNutpam
+          </a>
+          — helping schools build trust, fill admissions, and simplify daily operations from
+          Chennai.
+        </p>
+
+        <div class="mt-5 flex flex-wrap gap-2">
+          {{#each site.social}}
+            <a
+              href="{{this.href}}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="border-line text-ink-dim hover:border-royal hover:text-royal inline-flex min-h-11 items-center rounded-full border px-3.5 text-xs font-semibold transition-colors"
+            >
+              {{this.name}}
+            </a>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h2 class="mono-eyebrow text-ink-faint">Navigation</h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="{{url '/'}}" class="text-ink-dim hover:text-royal">Home</a></li>
+          <li><a href="{{url '/solutions/'}}" class="text-ink-dim hover:text-royal">8 Solution
+              Pillars</a></li>
+          <li><a href="{{url '/free-digital-audit/'}}" class="text-ink-dim hover:text-royal">Free
+              Digital Audit</a></li>
+          <li><a href="{{url '/contact/'}}" class="text-ink-dim hover:text-royal">Contact Us</a></li>
+          <li>
+            <a
+              href="{{site.parentUrl}}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-ink-dim hover:text-royal"
+            >
+              TechieNutpam.com ↗
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <h2 class="mono-eyebrow text-ink-faint">School Pillars</h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li>
+            <a
+              href="{{url '/solutions/#website-digital-presence'}}"
+              class="text-ink-dim hover:text-royal"
+            >
+              Websites &amp; Digital Presence
+            </a>
+          </li>
+          <li>
+            <a
+              href="{{url '/solutions/#admissions-lead-generation'}}"
+              class="text-ink-dim hover:text-royal"
+            >
+              Admissions &amp; Lead CRM
+            </a>
+          </li>
+          <li>
+            <a
+              href="{{url '/solutions/#school-management-tools'}}"
+              class="text-ink-dim hover:text-royal"
+            >
+              School ERP &amp; Attendance
+            </a>
+          </li>
+          <li>
+            <a
+              href="{{url '/solutions/#learning-and-academics'}}"
+              class="text-ink-dim hover:text-royal"
+            >
+              LMS &amp; School Mobile App
+            </a>
+          </li>
+          <li>
+            <a
+              href="{{url '/solutions/#ai-advanced-solutions'}}"
+              class="text-ink-dim hover:text-royal"
+            >
+              AI Chatbot &amp; Dashboards
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <h2 class="mono-eyebrow text-ink-faint">Direct Contact</h2>
+        <ul class="text-ink-dim mt-4 space-y-3 text-sm">
+          <li>
+            <span class="text-ink-faint block text-xs">Call our school growth team</span>
+            <a
+              href="{{site.contact.secondaryPhoneHref}}"
+              class="text-ink hover:text-royal font-semibold"
+              data-track="phone_click"
+            >
+              {{site.contact.secondaryPhoneDisplay}}
+            </a>
+            <span aria-hidden="true"> / </span>
+            <a
+              href="{{site.contact.primaryPhoneHref}}"
+              class="text-ink hover:text-royal font-semibold"
+              data-track="phone_click"
+            >
+              {{site.contact.primaryPhoneDisplay}}
+            </a>
+          </li>
+          <li>
+            <span class="text-ink-faint block text-xs">Email</span>
+            <a
+              href="mailto:{{site.contact.schoolsEmail}}"
+              class="text-ink decoration-line hover:text-royal font-medium underline underline-offset-4"
+            >
+              {{site.contact.schoolsEmail}}
+            </a>
+          </li>
+          <li>
+            <span class="text-ink-faint block text-xs">WhatsApp</span>
+            <a
+              href="{{site.contact.whatsappHref}}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-emerald-700 hover:underline"
+              data-track="whatsapp_click"
+            >
+              Chat with our Chennai team ↗
+            </a>
+          </li>
+          <li>
+            <span class="text-ink-faint block text-xs">Office</span>
+            <a
+              href="{{site.address.mapsQueryUrl}}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-ink-dim hover:text-royal text-xs leading-relaxed"
+            >
+              {{site.address.line1}},
+              {{site.address.city}},
+              {{site.address.state}}
+              {{site.address.postalCode}}
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div
+      class="border-line text-ink-faint mt-12 flex flex-col gap-4 border-t pt-6 text-xs md:flex-row md:items-center md:justify-between"
+    >
+      <p>
+        &copy;
+        <span data-current-year>{{currentYear}}</span>
+        {{site.legalName}}. All rights reserved.
+        <span class="hidden sm:inline"> · Designed &amp; developed by TechieNutpam.</span>
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="{{url '/privacy-policy/'}}" class="hover:text-ink">Privacy Policy</a>
+        <a href="{{url '/terms-and-conditions/'}}" class="hover:text-ink">Terms &amp; Conditions</a>
+        <a href="{{url '/cookie-policy/'}}" class="hover:text-ink">Cookie Policy</a>
+        <button
+          type="button"
+          data-open-cookie-settings
+          class="text-ink-dim decoration-line hover:text-royal cursor-pointer font-medium underline underline-offset-4"
+        >
+          Cookie Settings
+        </button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Non-intrusive WhatsApp Quick Chat CTA (Checklist §10 & §12) -->
+<a
+  id="floating-whatsapp"
+  href="{{site.contact.whatsappHref}}"
+  target="_blank"
+  rel="noopener noreferrer"
+  data-track="whatsapp_click"
+  aria-label="WhatsApp Us — Chat with TechieNutpam Schools"
+  class="no-print fixed right-5 bottom-5 z-30 inline-flex min-h-12 items-center gap-2 rounded-full bg-emerald-700 px-4 py-3 text-sm font-semibold text-white shadow-lg transition-transform hover:-translate-y-0.5 hover:bg-emerald-800"
+>
+  <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path
+      d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"
+    />
+  </svg>
+  <span class="hidden sm:inline">WhatsApp Us</span>
+</a>

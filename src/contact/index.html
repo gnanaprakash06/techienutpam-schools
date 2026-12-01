@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{> head-meta pageTitle="Contact TechieNutpam Schools | Digital Agency Chennai"
+    pageDescription="Contact TechieNutpam Schools in Velachery, Chennai. Call +91 88389 26094, email
+    prasannakanthan@techienutpam.in, or request a free school audit." breadcrumbTitle="Contact" }}
+  </head>
+  <body
+    data-form-endpoint="{{env.formEndpoint}}"
+    data-turnstile-key="{{env.turnstileSiteKey}}"
+    data-gtm-id="{{env.gtmId}}"
+    data-whatsapp-number="{{site.contact.whatsappNumber}}"
+  >
+    {{> header activeNav="contact"}}
+
+    <main id="main-content">
+      <section class="border-line bg-canvas border-b py-14 md:py-20">
+        <div class="container-shell max-w-4xl">
+          <span class="mono-eyebrow text-royal">Contact Us</span>
+          <h1 class="text-ink mt-2 text-4xl leading-tight font-bold sm:text-5xl">
+            Talk directly with our
+            <span class="editorial-serif text-royal italic">Chennai team.</span>
+          </h1>
+          <p class="text-ink-dim mt-4 text-lg leading-relaxed">
+            Whether you want a custom school website, stronger admission enquiries, or a tailored
+            School ERP &amp; parent app — start with a straightforward conversation.
+          </p>
+        </div>
+      </section>
+
+      <section class="bg-surface py-14 md:py-20">
+        <div class="container-shell grid gap-10 lg:grid-cols-12">
+          <div class="space-y-5 lg:col-span-5">
+            <div class="card-surface p-6">
+              <h2 class="mono-eyebrow text-royal">Legal Entity &amp; Office</h2>
+              <p class="text-ink mt-2 text-base font-bold">{{site.legalName}}</p>
+              <p class="text-ink-dim mt-1 text-sm leading-relaxed">
+                {{site.address.line1}}, {{site.address.city}}, {{site.address.state}}
+                {{site.address.postalCode}}, {{site.address.country}}
+              </p>
+              <a
+                href="{{site.address.mapsQueryUrl}}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-royal mt-3 inline-flex min-h-11 items-center text-sm font-semibold underline"
+              >
+                Open in Google Maps ↗
+              </a>
+            </div>
+
+            <div class="card-surface p-6">
+              <h2 class="mono-eyebrow text-royal">Phone &amp; WhatsApp</h2>
+              <p class="text-ink-faint mt-1 text-xs">{{site.contact.hours}}</p>
+              <ul class="mt-3 space-y-2 text-sm">
+                <li>
+                  <a
+                    href="{{site.contact.secondaryPhoneHref}}"
+                    data-track="phone_click"
+                    class="text-ink hover:text-royal font-semibold"
+                  >
+                    {{site.contact.secondaryPhoneDisplay}}
+                  </a>
+                  <span class="text-ink-faint"> · Schools Desk</span>
+                </li>
+                <li>
+                  <a
+                    href="{{site.contact.primaryPhoneHref}}"
+                    data-track="phone_click"
+                    class="text-ink hover:text-royal font-semibold"
+                  >
+                    {{site.contact.primaryPhoneDisplay}}
+                  </a>
+                  <span class="text-ink-faint"> · Direct / WhatsApp</span>
+                </li>
+                <li>
+                  <a
+                    href="{{site.contact.agencyPhoneHref}}"
+                    data-track="phone_click"
+                    class="text-ink hover:text-royal font-semibold"
+                  >
+                    {{site.contact.agencyPhoneDisplay}}
+                  </a>
+                  <span class="text-ink-faint"> · Main Agency</span>
+                </li>
+              </ul>
+              <a
+                href="{{site.contact.whatsappHref}}"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-track="whatsapp_click"
+                class="btn-primary mt-4 w-full"
+              >
+                Open WhatsApp Chat ↗
+              </a>
+            </div>
+
+            <div class="card-surface p-6">
+              <h2 class="mono-eyebrow text-royal">Email Channels</h2>
+              <ul class="mt-3 space-y-2 text-sm">
+                <li>
+                  <span class="text-ink-faint block text-xs">School Partnerships</span>
+                  <a
+                    href="mailto:{{site.contact.schoolsEmail}}"
+                    class="text-royal font-semibold underline"
+                  >
+                    {{site.contact.schoolsEmail}}
+                  </a>
+                </li>
+                <li>
+                  <span class="text-ink-faint block text-xs">General &amp; Privacy</span>
+                  <a
+                    href="mailto:{{site.contact.generalEmail}}"
+                    class="text-ink font-semibold underline"
+                  >
+                    {{site.contact.generalEmail}}
+                  </a>
+                </li>
+                <li>
+                  <span class="text-ink-faint block text-xs">Support</span>
+                  <a
+                    href="mailto:{{site.contact.supportEmail}}"
+                    class="text-ink font-semibold underline"
+                  >
+                    {{site.contact.supportEmail}}
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card-surface overflow-hidden">
+              <iframe
+                title="TechieNutpam office location in Velachery, Chennai"
+                src="https://maps.google.com/maps?q=Techie%20Nutpam%20Velachery%20Chennai&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                width="600"
+                height="260"
+                class="h-60 w-full border-0"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="card-surface p-6 sm:p-8 lg:col-span-7">
+            <h2 class="text-ink text-xl font-bold">Send an Enquiry or Book a Free Audit</h2>
+            <p class="text-ink-dim mt-1 mb-6 text-sm">
+              Free consultation with our engineering and school marketing team — response within 24
+              hours.
+            </p>
+            {{> audit-form formId="contact-audit"}}
+          </div>
+        </div>
+      </section>
+    </main>
+
+    {{> footer}} {{> cookie-banner}}
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

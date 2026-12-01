@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{> head-meta pageTitle="8 School Digital Solutions & ERP Tools | TechieNutpam"
+    pageDescription="Explore all 47 school digital services across websites, admissions CRM,
+    branding, SEO, school ERP, LMS, events and AI built for your school." breadcrumbTitle="8
+    Solution Pillars" }}
+  </head>
+  <body
+    data-form-endpoint="{{env.formEndpoint}}"
+    data-turnstile-key="{{env.turnstileSiteKey}}"
+    data-gtm-id="{{env.gtmId}}"
+    data-whatsapp-number="{{site.contact.whatsappNumber}}"
+  >
+    {{> header activeNav="solutions"}}
+
+    <main id="main-content">
+      <section class="border-line bg-canvas border-b py-14 md:py-20">
+        <div class="container-shell">
+          <div class="max-w-3xl">
+            <span
+              class="bg-gold text-ink inline-block rounded-full px-3 py-1 font-mono text-xs font-bold tracking-wider"
+            >
+              COMPLETE SERVICE CATALOG · 8 PILLARS · 47 SERVICES
+            </span>
+            <h1 class="text-ink mt-4 text-4xl leading-tight font-bold sm:text-5xl">
+              Every capability your school needs, under
+              <span class="editorial-serif text-royal italic">one roof.</span>
+            </h1>
+            <p class="text-ink-dim mt-4 text-lg leading-relaxed">
+              Start with a single initiative like your school website or admission campaign, or
+              adopt an integrated school management and AI suite built specifically around your
+              campus.
+            </p>
+          </div>
+
+          <!-- Jump Navigation across all 8 pillars -->
+          <nav aria-label="Jump to pillar" class="mt-8 flex flex-wrap gap-2">
+            {{#each pillars}}
+            <a
+              href="#{{this.id}}"
+              class="border-line bg-surface text-ink-dim hover:border-royal hover:text-royal inline-flex min-h-11 items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors"
+            >
+              <span class="text-royal font-mono text-xs">{{this.number}}</span>
+              <span>{{this.shortLabel}}</span>
+            </a>
+            {{/each}}
+          </nav>
+        </div>
+      </section>
+
+      <section class="bg-surface py-12 md:py-16">
+        <div class="container-shell space-y-16">
+          {{#each pillars}}
+          <article id="{{this.id}}" class="border-line border-b pb-14 last:border-b-0 last:pb-0">
+            <div class="grid gap-8 lg:grid-cols-12">
+              <div
+                class="royal-panel flex flex-col justify-between rounded-3xl p-6 sm:p-8 lg:col-span-5"
+              >
+                <div>
+                  <span
+                    class="bg-gold text-ink inline-block rounded-full px-3 py-1 font-mono text-[11px] font-bold tracking-wider uppercase"
+                  >
+                    {{this.number}} · {{this.tag}}
+                  </span>
+                  <h2 class="mt-4 font-serif text-3xl leading-tight text-white">
+                    {{this.headlinePrefix}}
+                    <em class="text-gold">{{this.headlineAccent}}</em>
+                  </h2>
+                  <p class="mt-3 text-sm leading-relaxed text-indigo-100">{{this.summary}}</p>
+                </div>
+                <div class="mt-6">{{> pillar-mockups mockupType=this.mockupType}}</div>
+              </div>
+
+              <div class="lg:col-span-7">
+                <div class="grid gap-4 sm:grid-cols-2">
+                  {{#each this.services}}
+                  <div class="card-surface flex items-start gap-3.5 p-5">
+                    <span
+                      class="tint-{{this.tint}} flex h-10 w-10 shrink-0 items-center justify-center rounded-xl font-mono text-xs font-bold"
+                      aria-hidden="true"
+                    >
+                      {{../number}}
+                    </span>
+                    <div>
+                      <h3 class="text-ink text-base font-bold">{{this.title}}</h3>
+                      <p class="text-ink-dim mt-1 text-sm leading-relaxed">{{this.description}}</p>
+                    </div>
+                  </div>
+                  {{/each}}
+                </div>
+              </div>
+            </div>
+          </article>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="royal-panel py-14">
+        <div
+          class="container-shell flex flex-col items-start justify-between gap-6 md:flex-row md:items-center"
+        >
+          <div class="max-w-2xl">
+            <h2 class="font-serif text-3xl text-white sm:text-4xl">
+              Not sure where to start? Let’s audit your current digital presence.
+            </h2>
+            <p class="mt-2 text-base text-indigo-100">
+              We’ll review your website, admissions funnel, social channels, and Google Maps
+              presence free of charge.
+            </p>
+          </div>
+          <a href="{{url '/free-digital-audit/'}}" class="btn-gold shrink-0">
+            Book Free Digital Audit →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    {{> footer}} {{> cookie-banner}}
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>

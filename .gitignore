@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment variables (Checklist §2: never commit real .env files)
+.env
+.env.local
+.env.*.local
+.env.example 
+
+# Logs and caches
+*.log
+npm-debug.log*
+.eslintcache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+*.pdf
+implementation_plan.md
+docs/
