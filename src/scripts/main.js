@@ -12,7 +12,7 @@ function updateCurrentYear() {
 }
 
 /**
- * Manages accessible open/close and Escape handling for the mobile drawer.
+ * Manages accessible open/close, slide transitions, and Escape handling for the mobile drawer.
  */
 function initMobileMenu() {
   const openBtn = document.getElementById('mobile-menu-open');
@@ -22,42 +22,45 @@ function initMobileMenu() {
     return;
   }
 
-  const closeDrawer = () => {
-    drawer.classList.add('hidden');
+  const closeDrawer = (restoreFocus = true) => {
+    drawer.classList.remove('is-open');
+    drawer.setAttribute('aria-hidden', 'true');
+    drawer.inert = true;
     openBtn.setAttribute('aria-expanded', 'false');
-    openBtn.focus();
+    if (restoreFocus) {
+      openBtn.focus();
+    }
   };
 
   openBtn.addEventListener('click', () => {
-    drawer.classList.remove('hidden');
+    drawer.inert = false;
+    drawer.setAttribute('aria-hidden', 'false');
+    drawer.classList.add('is-open');
     openBtn.setAttribute('aria-expanded', 'true');
     closeBtn.focus();
   });
 
-  closeBtn.addEventListener('click', closeDrawer);
+  closeBtn.addEventListener('click', () => closeDrawer(true));
 
   drawer.addEventListener('click', (event) => {
     if (event.target === drawer) {
-      closeDrawer();
+      closeDrawer(true);
     }
   });
 
   drawer.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      drawer.classList.add('hidden');
-      openBtn.setAttribute('aria-expanded', 'false');
-    });
+    link.addEventListener('click', () => closeDrawer(false));
   });
 
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && !drawer.classList.contains('hidden')) {
-      closeDrawer();
+    if (event.key === 'Escape' && drawer.classList.contains('is-open')) {
+      closeDrawer(true);
     }
   });
 }
 
 /**
- * Activates a tab and corresponding panel inside the 8-pillar explorer.
+ * Activates a tab and corresponding animated panel inside the 8-pillar explorer.
  */
 function activatePillarTab(tabs, panels, targetId, moveFocus = false) {
   tabs.forEach((tab) => {
@@ -118,6 +121,46 @@ function initPillarTabs() {
 }
 
 /**
+ * Reveals below-the-fold sections and cards progressively via IntersectionObserver.
+ */
+function initScrollReveals() {
+  const targets = Array.from(document.querySelectorAll('[data-reveal]'));
+  if (!targets.length) {
+    return;
+  }
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    targets.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+
+  document.documentElement.classList.add('motion-ready');
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) {
+          return;
+        }
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -32px 0px' }
+  );
+
+  targets.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.92) {
+      el.classList.add('is-visible');
+    } else {
+      observer.observe(el);
+    }
+  });
+}
+
+/**
  * Tracks direct phone and WhatsApp clicks when analytics consent is active.
  */
 function initClickTracking() {
@@ -132,6 +175,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateCurrentYear();
   initMobileMenu();
   initPillarTabs();
+  initScrollReveals();
   initCookieConsent();
   initAuditForms();
   initClickTracking();

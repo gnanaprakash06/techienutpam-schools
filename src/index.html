@@ -36,7 +36,7 @@
       <!-- 01 · Hero Section -->
       <section class="border-line bg-canvas border-b pt-10 pb-16 md:pt-14 md:pb-24">
         <div class="container-shell grid items-center gap-12 lg:grid-cols-12">
-          <div class="lg:col-span-6">
+          <div class="hero-rise lg:col-span-6">
             <div
               class="border-line bg-surface inline-flex items-center gap-2.5 rounded-full border px-3 py-1.5 shadow-2xs"
             >
@@ -79,8 +79,10 @@
             </ul>
           </div>
 
-          <div class="lg:col-span-6">
-            <div class="royal-panel relative overflow-hidden rounded-3xl p-5 shadow-2xl sm:p-7">
+          <div class="hero-rise lg:col-span-6">
+            <div
+              class="royal-panel group relative overflow-hidden rounded-3xl p-5 shadow-2xl sm:p-7"
+            >
               <div
                 class="bg-surface relative overflow-hidden rounded-2xl border border-white/15 shadow-lg"
               >
@@ -96,13 +98,13 @@
                     width="960"
                     height="716"
                     fetchpriority="high"
-                    class="aspect-[4/3] w-full object-cover"
+                    class="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
                 </picture>
               </div>
 
               <div class="mt-4 grid gap-3 sm:grid-cols-2">
-                <div class="bg-surface text-ink rounded-2xl p-4 shadow-md">
+                <div class="hero-card-float bg-surface text-ink rounded-2xl p-4 shadow-md">
                   <div class="flex items-center justify-between text-xs">
                     <span class="text-royal font-bold">Riverdale Website</span>
                     <span
@@ -117,12 +119,13 @@
                   <p class="text-ink-dim mt-1 text-xs">Mobile-first site + direct enquiry forms</p>
                 </div>
 
-                <div class="bg-surface text-ink rounded-2xl p-4 shadow-md">
+                <div class="hero-card-float bg-surface text-ink rounded-2xl p-4 shadow-md">
                   <div class="flex items-center justify-between text-xs">
                     <span class="text-royal font-bold">Admissions Pipeline</span>
                     <span
-                      class="rounded-full bg-emerald-50 px-2 py-0.5 font-mono text-[10px] font-bold text-emerald-800"
+                      class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2 py-0.5 font-mono text-[10px] font-bold text-emerald-800"
                     >
+                      <span class="live-dot" aria-hidden="true"></span>
                       LIVE CRM
                     </span>
                   </div>
@@ -146,7 +149,7 @@
       <!-- 02 · The Challenge & Our Promise -->
       <section class="border-line bg-surface border-b py-16 md:py-24">
         <div class="container-shell grid gap-10 lg:grid-cols-12 lg:items-start">
-          <div class="royal-panel rounded-3xl p-8 sm:p-10 lg:col-span-7">
+          <div class="royal-panel rounded-3xl p-8 sm:p-10 lg:col-span-7" data-reveal>
             <h2 class="text-3xl leading-tight font-bold sm:text-4xl">
               Schools today are judged online first
             </h2>
@@ -184,7 +187,11 @@
           <div class="space-y-4 lg:col-span-5">
             <p class="mono-eyebrow text-royal">Included With Every Engagement</p>
             {{#each site.onboardingSteps}}
-            <div class="card-surface flex items-start gap-4 p-5">
+            <div
+              class="card-surface card-interactive flex items-start gap-4 p-5"
+              data-reveal
+              data-delay="{{inc @index}}"
+            >
               <span
                 class="text-royal flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 font-mono text-sm font-bold"
                 aria-hidden="true"
@@ -225,7 +232,11 @@
             </h3>
             <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {{#each site.outcomes}}
-              <article class="card-surface flex flex-col justify-between p-6">
+              <article
+                class="card-surface card-interactive flex flex-col justify-between p-6"
+                data-reveal
+                data-delay="{{inc @index}}"
+              >
                 <div>
                   <span
                     class="tint-{{this.tint}} inline-flex h-10 w-10 items-center justify-center rounded-xl font-mono text-sm font-bold"
@@ -327,7 +338,7 @@
 
                 <div class="grid gap-4 sm:grid-cols-2 lg:col-span-7">
                   {{#each this.services}}
-                  <article class="card-surface flex items-start gap-3.5 p-5">
+                  <article class="card-surface card-interactive flex items-start gap-3.5 p-5">
                     <span
                       class="tint-{{this.tint}} flex h-10 w-10 shrink-0 items-center justify-center rounded-xl font-mono text-xs font-bold"
                       aria-hidden="true"
@@ -365,7 +376,7 @@
 
           <div class="space-y-3 lg:col-span-8">
             {{#each faq}}
-            <details class="card-surface group p-5">
+            <details class="card-surface card-interactive group p-5" data-reveal>
               <summary
                 class="text-ink flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-bold"
               >
@@ -381,7 +392,9 @@
                   <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
                 </svg>
               </summary>
-              <p class="border-line text-ink-dim mt-3 border-t pt-3 text-sm leading-relaxed">
+              <p
+                class="faq-answer border-line text-ink-dim mt-3 border-t pt-3 text-sm leading-relaxed"
+              >
                 {{this.answer}}
               </p>
             </details>
@@ -448,7 +461,7 @@
             </div>
           </div>
 
-          <div class="card-surface text-ink p-6 sm:p-8 lg:col-span-7">
+          <div class="card-surface text-ink p-6 sm:p-8 lg:col-span-7" data-reveal="scale">
             <h3 class="text-ink text-xl font-bold">Request Your School’s Free Digital Audit</h3>
             <p class="text-ink-dim mt-1 mb-6 text-sm">
               Share your school details below — our team responds within 1 business day.
