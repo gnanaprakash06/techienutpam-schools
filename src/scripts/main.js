@@ -1,5 +1,52 @@
+import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
 import { initCookieConsent, trackEvent } from './consent.js';
 import { initAuditForms } from './audit-form.js';
+
+/**
+ * Updates floating navbar shell state and scroll progress hairline.
+ */
+function updateNavbarState(header, scrollY, progress) {
+  if (!header) {
+    return;
+  }
+  header.classList.toggle('is-scrolled', scrollY > 36);
+  const clamped = Math.min(1, Math.max(0, Number.isFinite(progress) ? progress : 0));
+  header.style.setProperty('--scroll-progress', clamped.toFixed(4));
+}
+
+/**
+ * Initializes Lenis smooth scrolling and navbar scroll sync (respects reduced motion).
+ */
+function initSmoothScroll() {
+  const header = document.getElementById('site-header');
+  const readNative = () => {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    updateNavbarState(header, window.scrollY, maxScroll > 0 ? window.scrollY / maxScroll : 0);
+  };
+
+  readNative();
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.addEventListener('scroll', readNative, { passive: true });
+    return null;
+  }
+
+  const lenis = new Lenis({
+    autoRaf: true,
+    duration: 1.08,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smoothWheel: true,
+    anchors: { offset: -96 },
+    stopInertiaOnNavigate: true,
+  });
+
+  lenis.on('scroll', ({ scroll, progress }) => {
+    updateNavbarState(header, scroll, progress);
+  });
+
+  return lenis;
+}
 
 /**
  * Syncs footer copyright year dynamically so the year is never hard-coded (Checklist §3).
@@ -14,7 +61,7 @@ function updateCurrentYear() {
 /**
  * Manages accessible open/close, slide transitions, and Escape handling for the mobile drawer.
  */
-function initMobileMenu() {
+function initMobileMenu(lenis = null) {
   const openBtn = document.getElementById('mobile-menu-open');
   const closeBtn = document.getElementById('mobile-menu-close');
   const drawer = document.getElementById('mobile-nav-drawer');
@@ -27,6 +74,7 @@ function initMobileMenu() {
     drawer.setAttribute('aria-hidden', 'true');
     drawer.inert = true;
     openBtn.setAttribute('aria-expanded', 'false');
+    lenis?.start();
     if (restoreFocus) {
       openBtn.focus();
     }
@@ -37,6 +85,7 @@ function initMobileMenu() {
     drawer.setAttribute('aria-hidden', 'false');
     drawer.classList.add('is-open');
     openBtn.setAttribute('aria-expanded', 'true');
+    lenis?.stop();
     closeBtn.focus();
   });
 
@@ -172,8 +221,9 @@ function initClickTracking() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  const lenis = initSmoothScroll();
   updateCurrentYear();
-  initMobileMenu();
+  initMobileMenu(lenis);
   initPillarTabs();
   initScrollReveals();
   initCookieConsent();
